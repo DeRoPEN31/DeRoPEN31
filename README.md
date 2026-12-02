@@ -2,7 +2,7 @@
 
 # Hi, I'm DeRoPEN_DEv 👋
 
-[English](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_EN.md) · [Русский](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_RU.md) · [Беларуская](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_BE.md) · [中文](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_ZH.md) · [한국어](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_KO.md)
+[English](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README.md) · [Русский](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_RU.md) · [Беларуская](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_BE.md) · [中文](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_ZH.md) · [한국어](https://github.com/DeRoPEN31/DeRoPEN31/blob/main/README_KO.md)
 
 Solo developer of **plugins, mods and addons** for games.
 I write clean, open-source code and care about it being safe to use.
